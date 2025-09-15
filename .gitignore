@@ -16,3 +16,4 @@
 /subprojects/frida-gum.wrap
 /subprojects/frida-gum/
 /subprojects/frida-python/
+.DS_Store
